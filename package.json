@@ -1,0 +1,8 @@
+{
+  "name": "chatelier",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs",
+    "test": "node tests/smoke.js"
+  }
+}
